@@ -21,7 +21,7 @@ function getUserData() {
                 <div><b>Email:</b> ${email}</div>
                 <div><b>Coordinates:</b> ${lat}, ${lon}</div>
             `;
-      userDiv.classList.remove("hidden"); 
+      userDiv.classList.remove("hidden");
     })
     .catch((err) => {
       alert("Помилка завантаження даних");
